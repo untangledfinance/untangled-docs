@@ -1,8 +1,10 @@
 {
   "label": "Prime Vault",
   "position": 8,
+  "collapsed": true,
   "link": {
-    "type": "doc",
-    "id": "Prime/prime-vault/overview"
+    "type": "generated-index",
+    "slug": "/Prime/prime-vault",
+    "description": "A USDC vault with one share on Ethereum, Stellar and Solana. The steps follow the vault from its onboarding to a deposit, a withdrawal and a pause, with a short video for each."
   }
 }

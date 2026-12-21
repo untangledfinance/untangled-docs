@@ -75,6 +75,13 @@ const config = {
     [
       "@docusaurus/plugin-client-redirects",
       {
+        // Prime Vault "Deposit and withdraw" became two pages.
+        redirects: [
+          {
+            from: "/docs/Prime/prime-vault/deposit-and-withdraw",
+            to: "/docs/Prime/prime-vault/deposit",
+          },
+        ],
         // The Products section was renamed Solutions (/docs/products ->
         // /docs/solutions). Keep old links working, including any subpath.
         createRedirects(existingPath) {
