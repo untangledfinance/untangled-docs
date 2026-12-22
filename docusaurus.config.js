@@ -81,6 +81,11 @@ const config = {
             from: "/docs/Prime/prime-vault/deposit-and-withdraw",
             to: "/docs/Prime/prime-vault/deposit",
           },
+          // Prime on EVM became the Prime on Ethereum section.
+          {
+            from: "/docs/Prime/prime-on-evm",
+            to: "/docs/Prime/prime-on-ethereum",
+          },
         ],
         // The Products section was renamed Solutions (/docs/products ->
         // /docs/solutions). Keep old links working, including any subpath.
