@@ -1,0 +1,10 @@
+{
+  "label": "Prime on Ethereum",
+  "position": 6,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "slug": "/Prime/prime-on-ethereum",
+    "description": "The same Prime set-up on Ethereum, one page and one short video for each step: create a Prime Account, set up the custody gate, create the execution contract, install rules, run a move, use the wait and recover custody funds."
+  }
+}

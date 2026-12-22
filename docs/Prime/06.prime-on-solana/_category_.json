@@ -1,0 +1,10 @@
+{
+  "label": "Prime on Solana",
+  "position": 6.5,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "slug": "/Prime/prime-on-solana",
+    "description": "A Prime Account on Solana, one page and one short video for each step: create the account, change its signers and approvals, and approve a request in the Queue."
+  }
+}

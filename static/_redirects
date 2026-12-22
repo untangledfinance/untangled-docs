@@ -5,3 +5,6 @@
 
 # Prime Vault: Deposit and withdraw became two pages.
 /docs/Prime/prime-vault/deposit-and-withdraw /docs/Prime/prime-vault/deposit 301
+
+# Prime on EVM became the Prime on Ethereum section.
+/docs/Prime/prime-on-evm /docs/Prime/prime-on-ethereum 301
