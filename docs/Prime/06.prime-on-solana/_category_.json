@@ -5,6 +5,6 @@
   "link": {
     "type": "generated-index",
     "slug": "/Prime/prime-on-solana",
-    "description": "A Prime Account on Solana, one page and one short video for each step: create the account, change its signers and approvals, and approve a request in the Queue."
+    "description": "Prime on Solana, one page for each step, with short videos: create the account, set up custody, install the agent's rule, run a move, use a wait, recover funds, change signers and approve a request."
   }
 }
